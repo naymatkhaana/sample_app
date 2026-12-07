@@ -6,7 +6,9 @@ jobs:
     runs-on:
       ubuntu-latest
     steps:
+      - uses:
+          actions/checkout@v4
       - run:
           echo "This is sample pipeline"
       - run:
-          echo3 "Starting"
+          echo "Starting"
