@@ -7,6 +7,6 @@ jobs:
       ubuntu-latest
     steps:
       - run:
-          echo "This is sample pipeline"
+          echo ,.,"This is sample pipeline"
       - run:
           echo "Starting"
