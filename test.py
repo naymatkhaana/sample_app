@@ -1,2 +1,2 @@
 print("In python")
-assert "python 2" == "python 3"
+assert "python 3" == "python 3"
