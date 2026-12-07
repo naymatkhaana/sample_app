@@ -12,3 +12,5 @@ jobs:
           echo "This is sample pipeline"
       - run:
           echo "Starting"
+      - run:
+          python test.py
