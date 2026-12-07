@@ -1,1 +1,10 @@
-on: push
+on: 
+  push
+
+jobs:
+  job_1:
+    runs-on:
+      ubuntu-latest
+    steps:
+      - run:
+        echo "This is sample pipeline"
